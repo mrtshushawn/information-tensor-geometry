@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the project and specify the paper or result ID and commit you used."
+title: "信息张量几何 · Information Tensor Geometry"
+type: dataset
+authors:
+  - name: "mrtshushawn"
+    website: "https://github.com/mrtshushawn"
+version: "1.1-rc1"
+abstract: "Research collection on the structure and cost of information in finite systems, with proofs, finite experiments and Lean sources."
